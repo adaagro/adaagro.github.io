@@ -1,0 +1,22 @@
+{
+  "name": "ADA AGRO MARKET",
+  "short_name": "ADA AGRO",
+  "description": "Traktör ekipmanları ve tarım makinesi yedek parça",
+  "id": "/",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f8fafc",
+  "theme_color": "#14532d",
+  "lang": "tr",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Yönetim Paneli", "short_name": "Panel", "url": "/admin", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Siparişlerim", "short_name": "Siparişler", "url": "/siparislerim", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
